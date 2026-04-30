@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SOE System</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="box" id="login">
+  <h2>تسجيل الدخول</h2>
+  <input id="email" placeholder="Email"><br>
+  <input id="pass" type="password" placeholder="Password"><br>
+  <button onclick="login()">دخول</button>
+  <p id="msg"></p>
+</div>
+
+<div class="box hidden" id="dashboard">
+  <h2>🎉 مرحباً بك</h2>
+  <button onclick="logout()">تسجيل خروج</button>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
